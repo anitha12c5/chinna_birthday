@@ -99,6 +99,7 @@ const stories = [
 `Who would've thought that a random game
 would introduce me to someone who would
 eventually become such an important friend?
+
 BUT i haven't forgot the day where you bought
 A friend to fight with me ..but its ok because
 Of her we eventually became good friends
